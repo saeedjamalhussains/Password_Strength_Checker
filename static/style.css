@@ -1,0 +1,96 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    color: #333;
+}
+
+.container {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    width: 350px;
+    text-align: center;
+    backdrop-filter: blur(5px);
+}
+
+h1 {
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+    color: #444;
+}
+
+.input-group {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 1rem;
+}
+
+input {
+    flex-grow: 1;
+    padding: 10px;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+input:focus {
+    border-color: #667eea;
+}
+
+button {
+    padding: 10px 15px;
+    background-color: #667eea;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #5a6fd1;
+}
+
+.result {
+    font-weight: 600;
+    margin-bottom: 1rem;
+    padding: 10px;
+    border-radius: 5px;
+    display: none;
+}
+
+.result.Weak {
+    background-color: #ffdddd;
+    color: #d8000c;
+    display: block;
+}
+
+.result.Medium {
+    background-color: #fff3cd;
+    color: #856404;
+    display: block;
+}
+
+.result.Strong {
+    background-color: #d4edda;
+    color: #155724;
+    display: block;
+}
+
+.criteria {
+    text-align: left;
+    font-size: 0.85rem;
+    color: #666;
+}
+
+.criteria ul {
+    list-style-type: disc;
+    padding-left: 20px;
+}
